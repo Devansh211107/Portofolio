@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="850" viewBox="0 0 700 850">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#243b59"/><stop offset="1" stop-color="#17152e"/></linearGradient><radialGradient id="r"><stop stop-color="#6bd8e7" stop-opacity=".3"/><stop offset="1" stop-color="#6bd8e7" stop-opacity="0"/></radialGradient></defs>
-<rect width="700" height="850" fill="url(#g)"/><circle cx="350" cy="320" r="300" fill="url(#r)"/><circle cx="350" cy="295" r="112" fill="#91a5c2" opacity=".55"/><path d="M135 780c18-188 95-282 215-282s197 94 215 282" fill="#91a5c2" opacity=".55"/><text x="350" y="820" text-anchor="middle" fill="#d9e8fa" font-family="monospace" font-size="19" letter-spacing="4">ADD YOUR PHOTO</text>
-</svg>
